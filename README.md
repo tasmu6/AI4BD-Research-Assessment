@@ -144,6 +144,21 @@ The threshold is selected using validation data and is not adjusted using test r
 
 ## 6. Experimental Results
 
+### 6.0 Overall Performance Comparison
+
+The following table summarizes the performance of both models.
+
+| Method | Validation Clean | Validation Noisy | Test Clean | Test Noisy | Mean Latency (ms/image) |
+|---|---:|---:|---:|---:|---:|
+| Baseline Logistic Regression | 97.22% | 91.39% | 95.56% | 92.22% | Not measured |
+| Proposed Logistic Regression | 97.50% | 93.33% | 95.56% | 93.33% | 0.1552 |
+
+**Note:**
+- Both models were evaluated on the same clean and noisy samples.
+- Gaussian noise standard deviation: 0.20.
+- Latency was measured only for the proposed inference pipeline.
+- Baseline latency was not separately measured.
+
 ### 6.1 Validation Performance
 
 Accuracy comparison at noise level 0.20:
