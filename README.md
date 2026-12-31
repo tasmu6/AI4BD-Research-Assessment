@@ -465,7 +465,7 @@ python src/test_inference.py
 To use the inference component in another Python script:
 
 ```python
-from inference import predict_digit
+from src.inference import predict_digit
 
 result = predict_digit(normalized_8x8_image)
 
