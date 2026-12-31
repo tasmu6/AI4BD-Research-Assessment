@@ -74,7 +74,7 @@ print("Model training completed!")
 
 print("\nSelecting confidence threshold...")
 
-val_rng = np.random.default_rng(12345)
+val_rng = np.random.default_rng(42)
 
 val_noise = val_rng.normal(
     0,
@@ -138,7 +138,7 @@ print("Validation coverage:", round(best_coverage * 100, 2), "%")
 # 3. Generate Shared Test Noise
 # =====================================
 
-test_rng = np.random.default_rng(12345)
+test_rng = np.random.default_rng(42)
 
 test_noise = test_rng.normal(
     0,

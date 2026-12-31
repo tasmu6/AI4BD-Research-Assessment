@@ -78,7 +78,7 @@ print("\nImproved model training completed!")
 # 4. Generate Noisy Validation Data
 # =====================================
 
-validation_rng = np.random.default_rng(12345)
+validation_rng = np.random.default_rng(42)
 
 validation_noise = validation_rng.normal(
     0,

@@ -107,7 +107,7 @@ print("Improved training completed!")
 # 4. Generate Shared Test Noise
 # =====================================
 
-test_rng = np.random.default_rng(12345)
+test_rng = np.random.default_rng(42)
 
 test_noise = test_rng.normal(
     0,

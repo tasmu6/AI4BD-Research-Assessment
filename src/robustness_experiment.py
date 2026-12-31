@@ -39,7 +39,7 @@ noise_levels = [
 
 
 # Generate reproducible noise
-validation_rng = np.random.default_rng(12345)
+validation_rng = np.random.default_rng(42)
 
 random_noise = validation_rng.normal(
     0,
